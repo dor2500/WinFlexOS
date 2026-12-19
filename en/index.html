@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WinFlexOS 26H2 – Windows 11, without the noise</title>
-<meta name="description" content="WinFlexOS is a customized Windows 11 Pro 26H2: a one-screen installer, a local account with no Microsoft account, dark mode, Office preinstalled, and it installs on PCs without TPM.">
+<meta name="description" content="A clean Windows 11 Pro 26H2: a one-screen installer, a local account, dark mode and Office preinstalled. Works without TPM.">
 <meta property="og:title" content="WinFlexOS 26H2 – December 2026 Update">
-<meta property="og:description" content="A one-screen installer, a local account, dark mode and Office preinstalled. It even runs on PCs that Windows 11 rejects.">
+<meta property="og:description" content="A one-screen installer, a local account, dark mode and Office preinstalled. Works without TPM.">
 <meta property="og:image" content="https://dor2500.github.io/WinFlexOS/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=5">
+<link rel="stylesheet" href="../assets/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,14 +25,6 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#" aria-label="WinFlexOS, back to top"><img src="../assets/img/logo.png" alt="WinFlexOS" width="523" height="177"></a>
-    <nav aria-label="Main">
-      <a href="#trailer">Trailer</a>
-      <a href="#install">Install</a>
-      <a href="#menu">WinFlexMenu</a>
-      <a href="#older">Older PCs</a>
-      <a href="#new">What's new</a>
-      <a href="#faq">FAQ</a>
-    </nav>
     <a class="lang" href="../" hreflang="he" lang="he">עברית</a>
     <a class="btn btn-small" href="#download">Download</a>
   </div>
@@ -45,18 +37,16 @@
     <div class="hero-text">
       <p class="release">December 2026 Update</p>
       <h1><span>Windows 11,</span> <span>without the noise.</span></h1>
-      <p class="lead">WinFlexOS is a customized Windows 11 Pro 26H2. Pick a drive, name your user, and land on a dark desktop with Office ready to go. No Microsoft account, no setup screens and no TPM check.</p>
+      <p class="lead">Pick a drive, name your user, done. No Microsoft account, no TPM, no pile of setup screens.</p>
       <div class="cta">
-        <a class="btn" href="#download">Download the ISO <small>8.7GB</small></a>
+        <a class="btn" href="#download">Download <small>8.7GB</small></a>
         <a class="btn btn-ghost" href="#trailer">Watch the trailer</a>
       </div>
-      <p class="build">Windows 11 Pro 26H2, build 26300.10075. Microsoft Defender stays on.</p>
     </div>
     <figure class="hero-shot">
-      <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge screenshot: choose where to install">
-        <img src="../assets/img/install-disk-hero.webp" width="1400" height="893" alt="The only WinFlexOS setup screen: choosing a drive to install on, over the WinFlexOS space background">
+      <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: the drive screen">
+        <img src="../assets/img/install-disk-hero.webp" width="1400" height="945" alt="The only WinFlexOS setup screen: choosing a drive">
       </button>
-      <figcaption>This is all you'll see in setup: one screen to pick a drive. The installer itself is in Hebrew.</figcaption>
     </figure>
   </div>
 </section>
@@ -75,34 +65,28 @@
         <source src="../assets/video/trailer-en.mp4" type="video/mp4">
       </video>
     </div>
-    <p class="note">Every shot in the trailer and on this site comes from a clean install of this ISO in a virtual machine.</p>
   </div>
 </section>
 
 <section id="install" class="block">
   <div class="wrap">
-    <h2>The install, start to finish</h2>
-    <p class="sub">Four steps, and you only do something in two of them.</p>
+    <h2>This is the whole install</h2>
     <ol class="steps">
       <li>
-        <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: pick a drive"><img src="../assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="The screen for choosing where to install WinFlexOS"></button>
+        <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: choosing a drive"><img src="../assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="Choosing a drive"></button>
         <h3>Pick a drive</h3>
-        <p>No language screens, product key, license agreement or edition picker. Choose a drive and click Next.</p>
       </li>
       <li>
-        <button class="zoom" data-full="../assets/img/install-progress.webp" aria-label="Enlarge: setup running"><img src="../assets/img/install-progress-sm.webp" width="800" height="450" loading="lazy" alt="The WinFlexOS setup screen partway through"></button>
-        <h3>Setup runs by itself</h3>
-        <p>Files are copied and the PC restarts without you touching it.</p>
+        <button class="zoom" data-full="../assets/img/install-progress.webp" aria-label="Enlarge: setup running"><img src="../assets/img/install-progress-sm.webp" width="800" height="450" loading="lazy" alt="Setup in progress"></button>
+        <h3>Wait a few minutes</h3>
       </li>
       <li>
-        <button class="zoom" data-full="../assets/img/install-user.webp" aria-label="Enlarge: create a user"><img src="../assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="The local user screen, with the name WinFlex typed in"></button>
+        <button class="zoom" data-full="../assets/img/install-user.webp" aria-label="Enlarge: creating a user"><img src="../assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="Creating a local user"></button>
         <h3>Name your user</h3>
-        <p>A local account, with no Microsoft account and no internet connection. A password is up to you.</p>
       </li>
       <li>
-        <button class="zoom" data-full="../assets/img/desktop.webp" aria-label="Enlarge: the desktop"><img src="../assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="The dark WinFlexOS desktop with Word, Excel, PowerPoint and WinFlexMenu shortcuts"></button>
-        <h3>Your desktop is ready</h3>
-        <p>Dark mode, the WinFlexOS wallpaper, and Word, Excel and PowerPoint already on the desktop.</p>
+        <button class="zoom" data-full="../assets/img/desktop.webp" aria-label="Enlarge: the desktop"><img src="../assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="The dark WinFlexOS desktop"></button>
+        <h3>You're in</h3>
       </li>
     </ol>
   </div>
@@ -111,81 +95,18 @@
 <section class="block split">
   <div class="wrap split-in">
     <div>
-      <h2>Ready from the first second</h2>
+      <h2>What's inside</h2>
       <ul class="ticks">
-        <li><strong>Dark mode by default</strong> for every new user, in Windows and in apps.</li>
-        <li><strong>Office preinstalled:</strong> Word, Excel and PowerPoint from Office LTSC 2024.</li>
-        <li><strong>A clean Start menu,</strong> with apps grouped by category and a centered taskbar.</li>
-        <li><strong>Set up for Israel:</strong> Hebrew interface, keyboard and time zone.</li>
-        <li><strong>Microsoft Defender stays on.</strong> We didn't trade security for disk space.</li>
+        <li>Dark mode from the first boot</li>
+        <li>Word, Excel and PowerPoint preinstalled</li>
+        <li>Runs on PCs without TPM 2.0 or Secure Boot</li>
+        <li>First-time setup stays offline and pulls no updates</li>
+        <li>WinFlexMenu: AI tools, tweaks, themes and gaming</li>
+        <li>Defender and Edge stay on and keep updating</li>
       </ul>
     </div>
-    <button class="zoom shot-frame" data-full="../assets/img/start-menu.webp" aria-label="Enlarge: Start menu">
-      <img src="../assets/img/start-menu.webp" width="1600" height="900" loading="lazy" alt="The WinFlexOS Start menu in dark mode, with productivity, developer and utility categories">
-    </button>
-  </div>
-</section>
-
-<section id="menu" class="block">
-  <div class="wrap">
-    <h2>WinFlexMenu: everything in one place</h2>
-    <p class="sub">The app that comes with WinFlexOS. Its shortcut is waiting on the desktop.</p>
-    <div class="tabs">
-      <div role="tablist" aria-label="WinFlexMenu screens">
-        <button role="tab" id="t-dash" aria-controls="p-menu" aria-selected="true" data-img="menu-dashboard" data-text="Live system status: memory, disk and uptime, plus quick actions like cleanup, updates and Control Panel.">Dashboard</button>
-        <button role="tab" id="t-ai" aria-controls="p-menu" aria-selected="false" tabindex="-1" data-img="menu-ai" data-text="Shortcuts to dozens of AI tools: chatbots, search and research engines, and coding assistants.">AI hub</button>
-        <button role="tab" id="t-tweaks" aria-controls="p-menu" aria-selected="false" tabindex="-1" data-img="menu-tweaks" data-text="Ready-made themes, and one-click tweaks for the taskbar, Start menu and File Explorer.">Tweaks and themes</button>
-        <button role="tab" id="t-gaming" aria-controls="p-menu" aria-selected="false" tabindex="-1" data-img="menu-gaming" data-text="Scan for games, open game launchers and GPU software, and switch to maximum performance.">Gaming center</button>
-      </div>
-      <div id="p-menu" role="tabpanel" aria-labelledby="t-dash" class="tab-panel">
-        <button class="zoom shot-frame" data-full="../assets/img/menu-dashboard.webp" aria-label="Enlarge the selected screen">
-          <img id="menu-img" src="../assets/img/menu-dashboard.webp" width="1600" height="900" loading="lazy" alt="WinFlexMenu: Dashboard">
-        </button>
-        <p id="menu-text">Live system status: memory, disk and uptime, plus quick actions like cleanup, updates and Control Panel.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="older" class="block">
-  <div class="wrap">
-    <h2>No TPM? No problem.</h2>
-    <p class="sub">WinFlexOS skips the hardware checks in Windows 11 setup. It doesn't turn off TPM or Secure Boot on PCs that have them: it just doesn't require them.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">During setup</th><th scope="col">Regular Windows 11</th><th scope="col">WinFlexOS</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">TPM 2.0</th><td>Required</td><td class="yes">Not required</td></tr>
-          <tr><th scope="row">Secure Boot</th><td>Required</td><td class="yes">Not required</td></tr>
-          <tr><th scope="row">CPU on the supported list</th><td>Required</td><td class="yes">Not checked</td></tr>
-          <tr><th scope="row">Memory and storage check</th><td>Required</td><td class="yes">Not checked</td></tr>
-          <tr><th scope="row">Microsoft account and internet</th><td>Required in first-time setup</td><td class="yes">Local account, no internet</td></tr>
-          <tr><th scope="row">Microsoft Defender</th><td>On</td><td class="yes">On</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Tested with a full install on a virtual machine with no TPM, Secure Boot off and 4GB of memory.</p>
-  </div>
-</section>
-
-<section id="new" class="block">
-  <div class="wrap narrow">
-    <h2>What's new in the December 2026 Update</h2>
-    <ul class="changes">
-      <li><strong>Updated base:</strong> Windows 11 Pro 26H2, build 26300.10075.</li>
-      <li><strong>One-screen setup:</strong> just pick a drive, on a screen branded WinFlexOS.</li>
-      <li><strong>Shorter first-time setup:</strong> no privacy, network, OEM or license screens. Create a local user and you're done.</li>
-        <li><strong>Edge stays updated:</strong> at your first sign-in Edge updates itself in the background and gets automatic security updates from then on.</li>
-        <li><strong>Offline first-time setup:</strong> even with a cable plugged in, it stays off the network and pulls no updates. The network comes back on its own at your first sign-in.</li>
-      <li><strong>Built-in bypass</strong> for the TPM, Secure Boot, CPU, memory and storage checks.</li>
-      <li><strong>Dark mode by default</strong> for every new user.</li>
-      <li><strong>Fixed:</strong> the "Something went wrong" error when creating the local user.</li>
-      <li><strong>Fixed:</strong> the welcome app showed PowerShell errors and garbled Hebrew after Next. The fix is on the server, so existing installs get it the next time they run it.</li>
-      <li><strong>Smaller download:</strong> removed leftovers from an old Edge version and unneeded Office update files.</li>
-      <li>Settings › System › About now shows "WinFlexOS - December 2026 Update".</li>
-    </ul>
-    <button class="zoom shot-frame" data-full="../assets/img/about.webp" aria-label="Enlarge: About screen">
-      <img src="../assets/img/about-sm.webp" width="800" height="450" loading="lazy" alt="The About page in Settings: Windows 11 Pro 26H2, build 26300.10075, manufacturer WinFlexOS - December 2026 Update">
+    <button class="zoom shot-frame" data-full="../assets/img/menu-dashboard.webp" aria-label="Enlarge: WinFlexMenu">
+      <img src="../assets/img/menu-dashboard.webp" width="1600" height="900" loading="lazy" alt="WinFlexMenu dashboard">
     </button>
   </div>
 </section>
@@ -197,26 +118,21 @@
       <div class="dl-card">
         <dl class="file">
           <div><dt>File</dt><dd>WinFlexOS-26H2-18.12.2026.iso</dd></div>
-          <div><dt>Size</dt><dd>8.7GB</dd></div>
-          <div><dt>Based on</dt><dd>Windows 11 Pro 26H2, build 26300.10075</dd></div>
-          <div><dt>Date</dt><dd>December 18, 2026</dd></div>
-          <div><dt>Language</dt><dd>Hebrew (interface and setup)</dd></div>
+          <div><dt>Size</dt><dd>8.7GB, needs a 16GB USB drive</dd></div>
+          <div><dt>Base</dt><dd>Windows 11 Pro 26H2 (26300.10075)</dd></div>
           <div class="hash"><dt>SHA256</dt><dd><code id="sha">A9F99D19DDE93093E633D0BD10970E3AC8475D4C2C720198B9CD353751600C8A</code><button type="button" class="copy" data-copy="sha">Copy</button></dd></div>
         </dl>
         <a class="btn btn-big" href="https://drive.google.com/file/d/11oR9vJtlYLHlRl858F6aCAa9dRsG4_oh/view" rel="noopener" target="_blank">Download from Google Drive</a>
-        <p class="note">The file is larger than 8GB, so you need a USB drive of at least 16GB.</p>
       </div>
       <div>
-        <h3>Make a bootable USB drive</h3>
+        <h3>How to install</h3>
         <ol class="howto">
-          <li>Download <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a> and plug in a USB drive of 16GB or more. Everything on it will be erased.</li>
-          <li>In Rufus, choose the USB drive and the ISO file, then click START. If Rufus offers to remove the TPM or account requirements, you can skip that: it's already built in.</li>
-          <li>Boot the PC from the USB drive (usually F12, F11 or Esc at power-on), and pick a drive.</li>
+          <li>Get <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a>.</li>
+          <li>Pick the USB drive and the ISO, then click START. Everything on the USB drive is erased.</li>
+          <li>Boot from the USB drive (usually F12) and pick a drive.</li>
         </ol>
         <h3>Check the file</h3>
-        <p>In PowerShell, in the folder you downloaded to:</p>
         <pre><code>Get-FileHash .\WinFlexOS-26H2-18.12.2026.iso</code></pre>
-        <p>The result should match the SHA256 value shown here.</p>
       </div>
     </div>
   </div>
@@ -224,34 +140,22 @@
 
 <section id="faq" class="block">
   <div class="wrap narrow">
-    <h2>FAQ</h2>
+    <h2>Questions</h2>
     <details>
-      <summary>Is this official Windows from Microsoft?</summary>
-      <p>No. WinFlexOS is an independent customization built on Windows 11 Pro 26H2, and it isn't affiliated with Microsoft. Windows, Office and Defender are trademarks of Microsoft.</p>
+      <summary>Is this official Windows?</summary>
+      <p>No. It's an independent build based on Windows 11 Pro, not affiliated with Microsoft.</p>
     </details>
     <details>
-      <summary>Is it in English?</summary>
-      <p>The interface and setup are in Hebrew. You can add English or another language later in Settings › Time &amp; language.</p>
+      <summary>Is it activated?</summary>
+      <p>No. Windows and Office need your own license.</p>
     </details>
     <details>
-      <summary>Do Windows and Office come activated?</summary>
-      <p>No. Windows installs with the generic setup key for the Pro edition, and Office LTSC 2024 is installed without activation. To use them fully, you need your own licenses.</p>
+      <summary>Is it safe?</summary>
+      <p>Defender, the firewall and UAC work as usual. The bypass only skips the hardware checks during setup.</p>
     </details>
     <details>
-      <summary>Is security weakened by the changes?</summary>
-      <p>No. Microsoft Defender, the firewall and UAC work as usual. The bypass only skips the setup hardware checks, and doesn't turn off TPM or Secure Boot on PCs that have them.</p>
-    </details>
-    <details>
-      <summary>Do I need a Microsoft account or internet to install?</summary>
-      <p>No. In first-time setup you only name a local user. You can add a Microsoft account later in Settings if you want.</p>
-    </details>
-    <details>
-      <summary>Will installing erase what's on my PC?</summary>
-      <p>It installs on the drive you choose. If you choose a drive or partition with files, they can be erased. Back up what matters to you first.</p>
-    </details>
-    <details>
-      <summary>Where is the welcome app's code?</summary>
-      <p>The WinFlexOS welcome app and install menu are on <a href="https://github.com/dor2500/WinFlexOS-Setup" rel="noopener" target="_blank">GitHub</a>.</p>
+      <summary>Will it erase my files?</summary>
+      <p>Only on the drive you pick. Back up first.</p>
     </details>
   </div>
 </section>
@@ -261,8 +165,8 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <img src="../assets/img/logo.png" alt="WinFlexOS" width="262" height="89" loading="lazy">
-    <p>WinFlexOS is not a Microsoft product and isn't affiliated with Microsoft. Windows, Office and Microsoft Defender are trademarks of Microsoft Corporation.</p>
-    <a href="https://github.com/dor2500/WinFlexOS-Setup" rel="noopener" target="_blank">WinFlexOS-Setup on GitHub</a>
+    <p>Not affiliated with Microsoft. Windows and Office are trademarks of Microsoft.</p>
+    <a href="https://github.com/dor2500/WinFlexOS-Setup" rel="noopener" target="_blank">GitHub</a>
   </div>
 </footer>
 
@@ -271,6 +175,6 @@
   <img alt="">
 </dialog>
 
-<script src="../assets/app.js?v=4" defer></script>
+<script src="../assets/app.js?v=5" defer></script>
 </body>
 </html>

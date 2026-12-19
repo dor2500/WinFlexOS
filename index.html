@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WinFlexOS 26H2 – Windows 11, בלי כל הרעש</title>
-<meta name="description" content="WinFlexOS היא גרסה מותאמת של Windows 11 Pro 26H2: מסך התקנה אחד, משתמש מקומי בלי חשבון Microsoft, מצב כהה, Office מותקן מראש, ותמיכה במחשבים בלי TPM.">
+<meta name="description" content="Windows 11 Pro 26H2 נקי: מסך התקנה אחד, משתמש מקומי, מצב כהה ו-Office מותקן. עובד גם בלי TPM.">
 <meta property="og:title" content="WinFlexOS 26H2 – עדכון דצמבר 2026">
-<meta property="og:description" content="מסך התקנה אחד, משתמש מקומי, מצב כהה ו-Office מותקן מראש. רץ גם על מחשבים ש-Windows 11 פוסל.">
+<meta property="og:description" content="מסך התקנה אחד, משתמש מקומי, מצב כהה ו-Office מותקן. עובד גם בלי TPM.">
 <meta property="og:image" content="https://dor2500.github.io/WinFlexOS/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#100C35">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -25,14 +25,6 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#" aria-label="WinFlexOS, לראש הדף"><img src="assets/img/logo.png" alt="WinFlexOS" width="523" height="177"></a>
-    <nav aria-label="ניווט ראשי">
-      <a href="#trailer">טריילר</a>
-      <a href="#install">ההתקנה</a>
-      <a href="#menu">WinFlexMenu</a>
-      <a href="#older">מחשבים ישנים</a>
-      <a href="#new">מה חדש</a>
-      <a href="#faq">שאלות</a>
-    </nav>
     <a class="lang" href="en/" hreflang="en" lang="en">English</a>
     <a class="btn btn-small" href="#download">הורדה</a>
   </div>
@@ -45,18 +37,16 @@
     <div class="hero-text">
       <p class="release">עדכון דצמבר 2026</p>
       <h1><span>Windows 11,</span> <span>בלי כל הרעש.</span></h1>
-      <p class="lead">WinFlexOS היא גרסה מותאמת של Windows 11 Pro 26H2. בוחרים כונן, נותנים שם למשתמש, ומגיעים לשולחן עבודה כהה עם Office מוכן לעבודה. בלי חשבון Microsoft, בלי מסכי הגדרה ובלי בדיקת TPM.</p>
+      <p class="lead">בוחרים כונן, נותנים שם למשתמש, וזהו. בלי חשבון Microsoft, בלי TPM ובלי עשרות מסכים בדרך.</p>
       <div class="cta">
-        <a class="btn" href="#download">הורדת ה-ISO <small>8.7GB</small></a>
-        <a class="btn btn-ghost" href="#trailer">צפייה בטריילר</a>
+        <a class="btn" href="#download">הורדה <small>8.7GB</small></a>
+        <a class="btn btn-ghost" href="#trailer">לטריילר</a>
       </div>
-      <p class="build">Windows 11 Pro 26H2, גרסת Build&rlm; 26300.10075. Microsoft Defender פעיל.</p>
     </div>
     <figure class="hero-shot">
-      <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלת צילום המסך: בחירת מיקום להתקנה">
-        <img src="assets/img/install-disk-hero.webp" width="1400" height="945" alt="מסך ההתקנה היחיד של WinFlexOS: בחירת כונן להתקנה, על רקע החלל של WinFlexOS">
+      <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: מסך בחירת הכונן">
+        <img src="assets/img/install-disk-hero.webp" width="1400" height="945" alt="מסך ההתקנה היחיד של WinFlexOS: בחירת כונן">
       </button>
-      <figcaption>זה כל מה שתראו בהתקנה: מסך אחד לבחירת כונן.</figcaption>
     </figure>
   </div>
 </section>
@@ -64,7 +54,7 @@
 <section id="trailer" class="block">
   <div class="wrap">
     <div class="head">
-      <h2>דקה אחת, מההתקנה ועד שולחן העבודה</h2>
+      <h2>דקה אחת, מההתקנה עד שולחן העבודה</h2>
       <div class="seg" role="group" aria-label="שפת הטריילר">
         <button type="button" aria-pressed="true" data-src="assets/video/trailer-he.mp4">עברית</button>
         <button type="button" aria-pressed="false" data-src="assets/video/trailer-en.mp4" lang="en">English</button>
@@ -75,34 +65,28 @@
         <source src="assets/video/trailer-he.mp4" type="video/mp4">
       </video>
     </div>
-    <p class="note">כל הצילומים בטריילר ובאתר נלקחו מהתקנה נקייה של ה-ISO הזה, במחשב וירטואלי.</p>
   </div>
 </section>
 
 <section id="install" class="block">
   <div class="wrap">
-    <h2>ההתקנה, מתחילתה ועד סופה</h2>
-    <p class="sub">ארבעה שלבים, ורק בשניים מהם צריך לעשות משהו.</p>
+    <h2>ככה נראית ההתקנה</h2>
     <ol class="steps">
       <li>
-        <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: בחירת כונן"><img src="assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="מסך בחירת מיקום להתקנת WinFlexOS"></button>
+        <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: בחירת כונן"><img src="assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="מסך בחירת כונן"></button>
         <h3>בוחרים כונן</h3>
-        <p>בלי מסכי שפה, מפתח מוצר, הסכם רישיון או בחירת מהדורה. בוחרים כונן ולוחצים "הבא".</p>
       </li>
       <li>
-        <button class="zoom" data-full="assets/img/install-progress.webp" aria-label="הגדלה: התקנה רצה"><img src="assets/img/install-progress-sm.webp" width="800" height="450" loading="lazy" alt="מסך ההתקנה של WinFlexOS באמצע התהליך"></button>
-        <h3>ההתקנה רצה לבד</h3>
-        <p>הקבצים מועתקים והמחשב מופעל מחדש בלי שתצטרכו לגעת בו.</p>
+        <button class="zoom" data-full="assets/img/install-progress.webp" aria-label="הגדלה: ההתקנה רצה"><img src="assets/img/install-progress-sm.webp" width="800" height="450" loading="lazy" alt="ההתקנה באמצע"></button>
+        <h3>מחכים כמה דקות</h3>
       </li>
       <li>
-        <button class="zoom" data-full="assets/img/install-user.webp" aria-label="הגדלה: יצירת משתמש"><img src="assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="מסך יצירת משתמש מקומי, עם השם WinFlex"></button>
+        <button class="zoom" data-full="assets/img/install-user.webp" aria-label="הגדלה: יצירת משתמש"><img src="assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="מסך יצירת משתמש מקומי"></button>
         <h3>נותנים שם למשתמש</h3>
-        <p>משתמש מקומי, בלי חשבון Microsoft ובלי חיבור לאינטרנט. סיסמה היא לבחירתכם.</p>
       </li>
       <li>
-        <button class="zoom" data-full="assets/img/desktop.webp" aria-label="הגדלה: שולחן העבודה"><img src="assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="שולחן העבודה הכהה של WinFlexOS עם קיצורי Word, Excel, PowerPoint ו-WinFlexMenu"></button>
-        <h3>שולחן העבודה מוכן</h3>
-        <p>מצב כהה, טפט WinFlexOS, ו-Word, Excel ו-PowerPoint כבר על שולחן העבודה.</p>
+        <button class="zoom" data-full="assets/img/desktop.webp" aria-label="הגדלה: שולחן העבודה"><img src="assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="שולחן העבודה הכהה של WinFlexOS"></button>
+        <h3>אתם בפנים</h3>
       </li>
     </ol>
   </div>
@@ -111,81 +95,18 @@
 <section class="block split">
   <div class="wrap split-in">
     <div>
-      <h2>מוכן מהשנייה הראשונה</h2>
+      <h2>מה יש בפנים</h2>
       <ul class="ticks">
-        <li><strong>מצב כהה כברירת מחדל</strong> לכל משתמש חדש, גם לחלונות וגם לאפליקציות.</li>
-        <li><strong>Office מותקן מראש:</strong> Word, Excel ו-PowerPoint, בגרסת Office LTSC 2024.</li>
-        <li><strong>תפריט התחל נקי,</strong> עם האפליקציות מסודרות לפי קטגוריות ושורת המשימות במרכז.</li>
-        <li><strong>עברית מלאה:</strong> ממשק, מקלדת ואזור זמן מוגדרים לישראל.</li>
-        <li><strong>Microsoft Defender נשאר פעיל.</strong> לא ויתרנו על האבטחה כדי לחסוך מקום.</li>
+        <li>מצב כהה מהרגע הראשון</li>
+        <li>Word,&rlm; Excel ו-PowerPoint כבר מותקנים</li>
+        <li>עובד גם על מחשבים בלי TPM 2.0 או Secure Boot</li>
+        <li>ההגדרה הראשונית לא מתחברת לאינטרנט ולא מורידה עדכונים</li>
+        <li>WinFlexMenu: כלי AI, שיפורים, ערכות נושא וגיימינג</li>
+        <li>Defender ו-Edge נשארים פעילים ומתעדכנים</li>
       </ul>
     </div>
-    <button class="zoom shot-frame" data-full="assets/img/start-menu.webp" aria-label="הגדלה: תפריט התחל">
-      <img src="assets/img/start-menu.webp" width="1600" height="900" loading="lazy" alt="תפריט התחל של WinFlexOS במצב כהה, עם קטגוריות פרודוקטיביות, כלי פיתוח וכלים">
-    </button>
-  </div>
-</section>
-
-<section id="menu" class="block">
-  <div class="wrap">
-    <h2>WinFlexMenu: הכול במקום אחד</h2>
-    <p class="sub">האפליקציה שמגיעה עם WinFlexOS. קיצור שלה מחכה על שולחן העבודה.</p>
-    <div class="tabs">
-      <div role="tablist" aria-label="מסכי WinFlexMenu">
-        <button role="tab" id="t-dash" aria-controls="p-menu" aria-selected="true" data-img="menu-dashboard" data-text="מצב המערכת בזמן אמת: זיכרון, דיסק, זמן פעולה, ופעולות מהירות כמו ניקוי, עדכונים ולוח הבקרה.">לוח בקרה</button>
-        <button role="tab" id="t-ai" aria-controls="p-menu" aria-selected="false" tabindex="-1" data-img="menu-ai" data-text="קיצורים לעשרות כלי בינה מלאכותית: צ'אטבוטים, מנועי חיפוש ומחקר, וכלי עזר לפיתוח.">בינה מלאכותית</button>
-        <button role="tab" id="t-tweaks" aria-controls="p-menu" aria-selected="false" tabindex="-1" data-img="menu-tweaks" data-text="ערכות נושא מוכנות, ושיפורים בלחיצה אחת לשורת המשימות, לתפריט ההתחל ולסייר הקבצים.">שיפורים וערכות נושא</button>
-        <button role="tab" id="t-gaming" aria-controls="p-menu" aria-selected="false" tabindex="-1" data-img="menu-gaming" data-text="סריקת משחקים, פתיחת חנויות משחקים, תוכנות כרטיס מסך, ומצב ביצועים מרביים.">מרכז גיימינג</button>
-      </div>
-      <div id="p-menu" role="tabpanel" aria-labelledby="t-dash" class="tab-panel">
-        <button class="zoom shot-frame" data-full="assets/img/menu-dashboard.webp" aria-label="הגדלת המסך הנבחר">
-          <img id="menu-img" src="assets/img/menu-dashboard.webp" width="1600" height="900" loading="lazy" alt="WinFlexMenu: לוח בקרה">
-        </button>
-        <p id="menu-text">מצב המערכת בזמן אמת: זיכרון, דיסק, זמן פעולה, ופעולות מהירות כמו ניקוי, עדכונים ולוח הבקרה.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="older" class="block">
-  <div class="wrap">
-    <h2>אין TPM? אין בעיה.</h2>
-    <p class="sub">WinFlexOS מדלגת על בדיקות החומרה של התקנת Windows 11. היא לא מכבה את ה-TPM או את Secure Boot במחשבים שיש בהם: רק לא דורשת אותם.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">בהתקנה</th><th scope="col">Windows 11 רגיל</th><th scope="col">WinFlexOS</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">TPM 2.0</th><td>חובה</td><td class="yes">לא נדרש</td></tr>
-          <tr><th scope="row">Secure Boot</th><td>חובה</td><td class="yes">לא נדרש</td></tr>
-          <tr><th scope="row">מעבד מרשימת הנתמכים</th><td>חובה</td><td class="yes">לא נבדק</td></tr>
-          <tr><th scope="row">בדיקת זיכרון ונפח אחסון</th><td>חובה</td><td class="yes">לא נבדקת</td></tr>
-          <tr><th scope="row">חשבון Microsoft ואינטרנט</th><td>נדרשים בהגדרה הראשונית</td><td class="yes">משתמש מקומי, בלי אינטרנט</td></tr>
-          <tr><th scope="row">Microsoft Defender</th><td>פעיל</td><td class="yes">פעיל</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">נבדק בהתקנה מלאה על מחשב וירטואלי בלי TPM, עם Secure Boot כבוי ו-4GB זיכרון.</p>
-  </div>
-</section>
-
-<section id="new" class="block">
-  <div class="wrap narrow">
-    <h2>מה חדש בעדכון דצמבר 2026</h2>
-    <ul class="changes">
-      <li><strong>בסיס מעודכן:</strong> Windows 11 Pro 26H2, גרסת Build&rlm; 26300.10075.</li>
-      <li><strong>התקנה במסך אחד:</strong> רק בחירת כונן, במסך שממותג WinFlexOS.</li>
-      <li><strong>הגדרה ראשונית קצרה:</strong> בלי מסכי פרטיות, רשת, OEM והסכם רישיון. יוצרים משתמש מקומי וזהו.</li>
-        <li><strong>Edge מתעדכן:</strong> בכניסה הראשונה Edge מתעדכן ברקע לגרסה האחרונה ומקבל מאז עדכוני אבטחה אוטומטיים.</li>
-        <li><strong>הגדרה ראשונית בלי אינטרנט:</strong> גם כשהכבל מחובר, היא לא מתחברת לרשת ולא מושכת עדכונים. הרשת חוזרת לבד בכניסה הראשונה לשולחן העבודה.</li>
-      <li><strong>מעקף מובנה</strong> לבדיקות TPM, Secure Boot, מעבד, זיכרון ונפח אחסון.</li>
-      <li><strong>מצב כהה כברירת מחדל</strong> לכל משתמש חדש.</li>
-      <li><strong>תוקן:</strong> השגיאה "משהו השתבש" ביצירת המשתמש המקומי.</li>
-      <li><strong>תוקן:</strong> באפליקציית הפתיחה הופיעו שגיאות PowerShell ועברית משובשת אחרי "הבא". התיקון עלה לשרת, כך שגם התקנות קיימות מקבלות אותו בהפעלה הבאה.</li>
-      <li><strong>קובץ קטן יותר:</strong> הוסרו שאריות של Edge ישן וקבצי עדכון מיותרים של Office.</li>
-      <li>ב"הגדרות ← מערכת ← אודות" מופיע "WinFlexOS - December 2026 Update".</li>
-    </ul>
-    <button class="zoom shot-frame" data-full="assets/img/about.webp" aria-label="הגדלה: מסך אודות">
-      <img src="assets/img/about-sm.webp" width="800" height="450" loading="lazy" alt="מסך אודות בהגדרות: Windows 11 Pro 26H2, גרסה 26300.10075, יצרן WinFlexOS - December 2026 Update">
+    <button class="zoom shot-frame" data-full="assets/img/menu-dashboard.webp" aria-label="הגדלה: WinFlexMenu">
+      <img src="assets/img/menu-dashboard.webp" width="1600" height="900" loading="lazy" alt="WinFlexMenu, לוח הבקרה">
     </button>
   </div>
 </section>
@@ -197,25 +118,21 @@
       <div class="dl-card">
         <dl class="file">
           <div><dt>קובץ</dt><dd dir="ltr">WinFlexOS-26H2-18.12.2026.iso</dd></div>
-          <div><dt>גודל</dt><dd>8.7GB</dd></div>
-          <div><dt>מבוסס על</dt><dd>Windows 11 Pro 26H2, Build&rlm; 26300.10075</dd></div>
-          <div><dt>תאריך</dt><dd>18.12.2026</dd></div>
+          <div><dt>גודל</dt><dd>8.7GB, צריך דיסק און קי של 16GB</dd></div>
+          <div><dt>בסיס</dt><dd>Windows 11 Pro 26H2&rlm; (26300.10075)</dd></div>
           <div class="hash"><dt>SHA256</dt><dd><code dir="ltr" id="sha">A9F99D19DDE93093E633D0BD10970E3AC8475D4C2C720198B9CD353751600C8A</code><button type="button" class="copy" data-copy="sha">העתקה</button></dd></div>
         </dl>
         <a class="btn btn-big" href="https://drive.google.com/file/d/11oR9vJtlYLHlRl858F6aCAa9dRsG4_oh/view" rel="noopener" target="_blank">הורדה מ-Google Drive</a>
-        <p class="note">הקובץ גדול מ-8GB, ולכן צריך דיסק און קי של 16GB לפחות.</p>
       </div>
       <div>
-        <h3>יצירת דיסק און קי להתקנה</h3>
+        <h3>איך מתקינים</h3>
         <ol class="howto">
-          <li>מורידים את <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a> ומחברים דיסק און קי של 16GB לפחות. כל מה שעליו יימחק.</li>
-          <li>ב-Rufus בוחרים את הדיסק און קי ואת קובץ ה-ISO, ולוחצים START. אם Rufus מציע אפשרויות להסרת דרישות TPM או חשבון, אפשר לוותר עליהן: הן כבר בפנים.</li>
-          <li>מפעילים את המחשב מהדיסק און קי (בדרך כלל עם F12, F11 או Esc בהדלקה), ובוחרים כונן.</li>
+          <li>מורידים את <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a>.</li>
+          <li>בוחרים בו את הדיסק און קי ואת ה-ISO ולוחצים START. כל מה שעל הדיסק און קי יימחק.</li>
+          <li>מדליקים את המחשב מהדיסק און קי (בדרך כלל F12) ובוחרים כונן.</li>
         </ol>
-        <h3>בדיקת תקינות הקובץ</h3>
-        <p>ב-PowerShell, בתיקייה שאליה הורדתם:</p>
+        <h3>בדיקת הקובץ</h3>
         <pre dir="ltr"><code>Get-FileHash .\WinFlexOS-26H2-18.12.2026.iso</code></pre>
-        <p>התוצאה צריכה להיות זהה לערך SHA256 שבצד.</p>
       </div>
     </div>
   </div>
@@ -225,28 +142,20 @@
   <div class="wrap narrow">
     <h2>שאלות</h2>
     <details>
-      <summary>זה Windows רשמי של Microsoft?</summary>
-      <p>לא. WinFlexOS היא התאמה עצמאית שנבנתה על בסיס Windows 11 Pro 26H2 ואינה קשורה ל-Microsoft. Windows, Office ו-Defender הם סימנים מסחריים של Microsoft.</p>
+      <summary>זה Windows רשמי?</summary>
+      <p>לא. זו גרסה עצמאית שמבוססת על Windows 11 Pro, ואין לה קשר ל-Microsoft.</p>
     </details>
     <details>
-      <summary>האם Windows ו-Office מגיעים מופעלים?</summary>
-      <p>לא. Windows מותקן עם מפתח ההתקנה הכללי של מהדורת Pro, ו-Office LTSC 2024 מותקן בלי הפעלה. כדי להשתמש בהם באופן מלא צריך רישיון משלכם.</p>
+      <summary>זה מגיע מופעל?</summary>
+      <p>לא. ל-Windows ול-Office צריך רישיון משלכם.</p>
     </details>
     <details>
-      <summary>האבטחה נפגעה בגלל ההתאמות?</summary>
-      <p>לא. Microsoft Defender, חומת האש ו-UAC פעילים כרגיל. המעקף רק מדלג על בדיקות החומרה של ההתקנה, ולא מכבה TPM או Secure Boot במחשבים שיש בהם.</p>
+      <summary>זה בטוח?</summary>
+      <p>Defender, חומת האש ו-UAC עובדים כרגיל. המעקף רק מדלג על בדיקות החומרה בהתקנה.</p>
     </details>
     <details>
-      <summary>צריך חשבון Microsoft או אינטרנט כדי להתקין?</summary>
-      <p>לא. בהגדרה הראשונית רק נותנים שם למשתמש מקומי. אפשר לחבר חשבון Microsoft מאוחר יותר בהגדרות, אם רוצים.</p>
-    </details>
-    <details>
-      <summary>ההתקנה מוחקת את מה שיש לי במחשב?</summary>
-      <p>היא מתקינה על הכונן שתבחרו. אם תבחרו כונן או מחיצה עם קבצים, הם עלולים להימחק. גבו את מה שחשוב לכם לפני ההתקנה.</p>
-    </details>
-    <details>
-      <summary>איפה הקוד של אפליקציית הפתיחה?</summary>
-      <p>אפליקציית הפתיחה ותפריט ההתקנות של WinFlexOS נמצאים ב-<a href="https://github.com/dor2500/WinFlexOS-Setup" rel="noopener" target="_blank">GitHub</a>.</p>
+      <summary>ההתקנה תמחק לי קבצים?</summary>
+      <p>רק בכונן שתבחרו. תגבו לפני.</p>
     </details>
   </div>
 </section>
@@ -256,8 +165,8 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <img src="assets/img/logo.png" alt="WinFlexOS" width="262" height="89" loading="lazy">
-    <p>WinFlexOS אינה מוצר של Microsoft ואינה קשורה אליה. Windows, Office ו-Microsoft Defender הם סימנים מסחריים של Microsoft Corporation.</p>
-    <a href="https://github.com/dor2500/WinFlexOS-Setup" rel="noopener" target="_blank">WinFlexOS-Setup ב-GitHub</a>
+    <p>לא קשור ל-Microsoft. Windows ו-Office הם סימנים מסחריים של Microsoft.</p>
+    <a href="https://github.com/dor2500/WinFlexOS-Setup" rel="noopener" target="_blank">GitHub</a>
   </div>
 </footer>
 
@@ -266,6 +175,6 @@
   <img alt="">
 </dialog>
 
-<script src="assets/app.js?v=4" defer></script>
+<script src="assets/app.js?v=5" defer></script>
 </body>
 </html>
