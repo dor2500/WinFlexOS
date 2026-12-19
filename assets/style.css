@@ -192,6 +192,21 @@ dialog#lightbox .close { position: absolute; top: 10px; inset-inline-start: 10px
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+/* language switch */
+.lang { color: var(--muted); text-decoration: none; font-size: .95rem; padding: 6px 12px; border: 1px solid var(--line); border-radius: var(--r-ui); }
+.lang:hover { color: var(--star); border-color: var(--cyan); }
+.top nav + .lang { margin-inline-start: 0; }
+
+/* English (LTR) page */
+:lang(en) body, body:lang(en) { font-family: "IBM Plex Sans", var(--body); }
+[dir="ltr"] .hero {
+  background:
+    linear-gradient(to right, rgba(16, 12, 53, .9), rgba(16, 12, 53, .55) 42%, rgba(16, 12, 53, .1) 75%),
+    url(img/space.webp?v=2) center 60% / cover no-repeat;
+}
+[dir="ltr"] .ticks li::before { transform: rotate(-45deg); }
+[dir="ltr"] h1 { letter-spacing: .005em; font-size: clamp(3.6rem, 8vw, 7.6rem); }
+
 /* grid children may shrink below their content (pre, long hashes) */
 .hero-in > *, .split-in > *, .dl-grid > *, .steps > * { min-width: 0; }
 
