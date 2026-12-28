@@ -131,7 +131,7 @@ h3 { margin: 18px 0 6px; font-size: 1.2rem; font-weight: 600; line-height: 1.35;
 .dl-alt { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
 .dl-alt-title { margin: 0 0 14px; font-weight: 600; font-size: 1.05rem; color: #fff; }
 .dl-alt-title small { font-weight: 400; color: var(--muted); margin-inline-start: 6px; }
-.dl-alt .file { margin-bottom: 18px; }
+.dl-alt .file { margin-bottom: 0; }
 .file { margin: 0 0 28px; display: grid; gap: 14px; }
 .file div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: baseline; }
 .file dt { color: var(--muted); font-size: .93rem; }
