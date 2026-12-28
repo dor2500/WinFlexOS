@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -25,6 +25,11 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#" aria-label="WinFlexOS, לראש הדף"><img src="assets/img/logo.png" alt="WinFlexOS" width="523" height="177"></a>
+    <nav class="nav" aria-label="ניווט בדף">
+      <a href="#editions">גרסאות</a>
+      <a href="#download">הוראות התקנה</a>
+      <a href="#faq">שאלות</a>
+    </nav>
     <a class="lang" href="en/" hreflang="en" lang="en">English</a>
     <a class="btn btn-small" href="https://drive.google.com/drive/folders/1SgV4CsKPHRYblELJMWIucjD7ucQ07Ij2" rel="noopener" target="_blank">הורדה</a>
   </div>
@@ -118,10 +123,6 @@
         <h3>בוחרים שפה</h3>
       </li>
       <li>
-        <button class="zoom" data-full="assets/img/setup-edition-he.webp" aria-label="הגדלה: בחירת גרסה"><img src="assets/img/setup-edition-he-sm.webp" width="800" height="450" loading="lazy" alt="בחירת גרסה"></button>
-        <h3>בוחרים גרסה</h3>
-      </li>
-      <li>
         <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: בחירת כונן"><img src="assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="בחירת כונן"></button>
         <h3>בוחרים כונן</h3>
       </li>
@@ -146,7 +147,7 @@
         <li>עברית ואנגלית, לפי מה שבחרתם במסך הראשון</li>
         <li>עובד גם על מחשבים בלי TPM 2.0 או Secure Boot</li>
         <li>ההגדרה הראשונית לא מתחברת לאינטרנט ולא מורידה עדכונים</li>
-        <li>WinFlexMenu: כלי AI, שיפורים, ערכות נושא וגיימינג</li>
+        <li>WinFlexMenu (בגרסה המלאה): כלי AI, שיפורים, ערכות נושא וגיימינג</li>
         <li>Windows Update מביא עדכוני אבטחה ודרייברים בלבד, בלי גרסאות חדשות באמצע</li>
       </ul>
     </div>
@@ -169,6 +170,15 @@
           <div class="hash"><dt>SHA256</dt><dd><code dir="ltr" id="sha">308062716108ED8FFC285C63C6986FC377E6674D9C75CA41D06A6934FA471F12</code><button type="button" class="copy" data-copy="sha">העתקה</button></dd></div>
         </dl>
         <a class="btn btn-big" href="https://drive.google.com/drive/folders/1SgV4CsKPHRYblELJMWIucjD7ucQ07Ij2" rel="noopener" target="_blank">הורדה מ-Google Drive</a>
+        <div class="dl-folders">
+          <p class="dl-folders-title">מה יש בתיקייה:</p>
+          <ul class="ticks">
+            <li><strong dir="ltr">WinFlex-All-in-One</strong>: הקובץ הראשי (4 הגרסאות + תיקון עדכונים)</li>
+            <li><strong dir="ltr">WinFlex-OldPC</strong>: למחשבים ישנים מלפני 2009</li>
+            <li><strong dir="ltr">WinFlex-Pi</strong>: גרסת 32 ביט ל-Raspberry Pi 2</li>
+            <li><strong dir="ltr">WinFlex-PE</strong>: מערכת הצלה וטכנאים מהדיסק און קי (לא להתקנה)</li>
+          </ul>
+        </div>
         <div class="dl-alt">
           <p class="dl-alt-title">Old PC <small>באותה תיקייה, למעבדי 64 ביט מלפני 2009</small></p>
           <dl class="file">

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=8">
+<link rel="stylesheet" href="../assets/style.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,6 +25,11 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#" aria-label="WinFlexOS, back to top"><img src="../assets/img/logo.png" alt="WinFlexOS" width="523" height="177"></a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#editions">Editions</a>
+      <a href="#download">How to install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
     <a class="lang" href="../" hreflang="he" lang="he">עברית</a>
     <a class="btn btn-small" href="https://drive.google.com/drive/folders/1SgV4CsKPHRYblELJMWIucjD7ucQ07Ij2" rel="noopener" target="_blank">Download</a>
   </div>
@@ -118,10 +123,6 @@
         <h3>Pick a language</h3>
       </li>
       <li>
-        <button class="zoom" data-full="../assets/img/setup-edition-en.webp" aria-label="Enlarge: choosing an edition"><img src="../assets/img/setup-edition-en-sm.webp" width="800" height="450" loading="lazy" alt="choosing an edition"></button>
-        <h3>Pick an edition</h3>
-      </li>
-      <li>
         <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: choosing a drive"><img src="../assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="choosing a drive"></button>
         <h3>Pick a drive</h3>
       </li>
@@ -146,7 +147,7 @@
         <li>English or Hebrew, whichever you picked on the first screen</li>
         <li>Runs on PCs without TPM 2.0 or Secure Boot</li>
         <li>First-time setup stays offline and pulls no updates</li>
-        <li>WinFlexMenu: AI tools, tweaks, themes and gaming</li>
+        <li>WinFlexMenu (full edition): AI tools, tweaks, themes and gaming</li>
         <li>Windows Update brings security updates and drivers only, no surprise new versions</li>
       </ul>
     </div>
@@ -169,6 +170,15 @@
           <div class="hash"><dt>SHA256</dt><dd><code id="sha">308062716108ED8FFC285C63C6986FC377E6674D9C75CA41D06A6934FA471F12</code><button type="button" class="copy" data-copy="sha">Copy</button></dd></div>
         </dl>
         <a class="btn btn-big" href="https://drive.google.com/drive/folders/1SgV4CsKPHRYblELJMWIucjD7ucQ07Ij2" rel="noopener" target="_blank">Download from Google Drive</a>
+        <div class="dl-folders">
+          <p class="dl-folders-title">Inside the folder:</p>
+          <ul class="ticks">
+            <li><strong>WinFlex-All-in-One</strong>: the main ISO (4 editions + update fix)</li>
+            <li><strong>WinFlex-OldPC</strong>: for pre-2009 64-bit PCs</li>
+            <li><strong>WinFlex-Pi</strong>: 32-bit build for Raspberry Pi 2</li>
+            <li><strong>WinFlex-PE</strong>: bootable rescue/technician environment (not for OS install)</li>
+          </ul>
+        </div>
         <div class="dl-alt">
           <p class="dl-alt-title">Old PC <small>In the same folder, for 64-bit CPUs before 2009</small></p>
           <dl class="file">
