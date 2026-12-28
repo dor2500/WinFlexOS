@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WinFlexOS 26H2 – Windows 11, בלי כל הרעש</title>
-<meta name="description" content="Windows 11 Pro 26H2 נקי: מסך התקנה אחד, משתמש מקומי, מצב כהה ו-Office מותקן. עובד גם בלי TPM.">
-<meta property="og:title" content="WinFlexOS 26H2 – עדכון דצמבר 2026">
-<meta property="og:description" content="מסך התקנה אחד, משתמש מקומי, מצב כהה ו-Office מותקן. עובד גם בלי TPM.">
+<meta name="description" content="Windows 11 26H2 נקי, בעברית ובאנגלית: גרסה מלאה עם 108 עיצובים, או Super Lite למחשבים ישנים. עובד גם בלי TPM.">
+<meta property="og:title" content="WinFlexOS 26H2 – ארבע גרסאות בקובץ אחד">
+<meta property="og:description" content="גרסה מלאה עם 108 עיצובים, או Super Lite למחשבים ישנים. בעברית ובאנגלית.">
 <meta property="og:image" content="https://dor2500.github.io/WinFlexOS/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#100C35">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -26,7 +26,7 @@
   <div class="wrap top-in">
     <a class="brand" href="#" aria-label="WinFlexOS, לראש הדף"><img src="assets/img/logo.png" alt="WinFlexOS" width="523" height="177"></a>
     <a class="lang" href="en/" hreflang="en" lang="en">English</a>
-    <a class="btn btn-small" href="#download">הורדה</a>
+    <a class="btn btn-small" href="#download">התקנה</a>
   </div>
 </header>
 
@@ -35,17 +35,17 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-text">
-      <p class="release">עדכון דצמבר 2026</p>
+      <p class="release">גרסת 28 בדצמבר 2026</p>
       <h1><span>Windows 11,</span> <span>בלי כל הרעש.</span></h1>
-      <p class="lead">בוחרים כונן, נותנים שם למשתמש, וזהו. בלי חשבון Microsoft, בלי TPM ובלי עשרות מסכים בדרך.</p>
+      <p class="lead">בוחרים שפה, גרסה וכונן, נותנים שם למשתמש, וזהו. יש גרסה מלאה, ויש קלה למחשבים ישנים. בלי חשבון Microsoft ובלי TPM.</p>
       <div class="cta">
-        <a class="btn" href="#download">הורדה <small>8.7GB</small></a>
+        <a class="btn" href="#editions">איזו גרסה מתאימה לי</a>
         <a class="btn btn-ghost" href="#trailer">לטריילר</a>
       </div>
     </div>
     <figure class="hero-shot">
       <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: מסך בחירת הכונן">
-        <img src="assets/img/install-disk-hero.webp" width="1400" height="945" alt="מסך ההתקנה היחיד של WinFlexOS: בחירת כונן">
+        <img src="assets/img/install-disk-hero.webp" width="1400" height="945" alt="מסך בחירת הכונן בהתקנה של WinFlexOS">
       </button>
     </figure>
   </div>
@@ -56,15 +56,56 @@
     <div class="head">
       <h2>מההתקנה עד שולחן העבודה</h2>
       <div class="seg" role="group" aria-label="שפת הטריילר">
-        <button type="button" aria-pressed="true" data-src="assets/video/trailer-he.mp4">עברית</button>
-        <button type="button" aria-pressed="false" data-src="assets/video/trailer-en.mp4" lang="en">English</button>
+        <button type="button" aria-pressed="true" data-src="assets/video/trailer-he.mp4?v=2">עברית</button>
+        <button type="button" aria-pressed="false" data-src="assets/video/trailer-en.mp4?v=2" lang="en">English</button>
       </div>
     </div>
     <div class="video">
-      <video id="trailer-video" controls preload="metadata" playsinline poster="assets/img/trailer-poster.jpg">
-        <source src="assets/video/trailer-he.mp4" type="video/mp4">
+      <video id="trailer-video" controls preload="metadata" playsinline poster="assets/img/trailer-poster.jpg?v=2">
+        <source src="assets/video/trailer-he.mp4?v=2" type="video/mp4">
       </video>
     </div>
+  </div>
+</section>
+
+<section id="editions" class="block">
+  <div class="wrap">
+    <h2>איזו גרסה מתאימה לכם</h2>
+    <p class="sub">שתי הראשונות נמצאות באותו קובץ התקנה, וכל אחת מהן קיימת גם בלי Defender.</p>
+    <div class="eds">
+      <article class="ed">
+        <button class="zoom" data-full="assets/img/desktop.webp" aria-label="הגדלה: שולחן העבודה של הגרסה המלאה"><img src="assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="שולחן העבודה של הגרסה המלאה"></button>
+        <h3>WinFlexOS</h3>
+        <p class="ed-for">לרוב המחשבים</p>
+        <p>המערכת המלאה, עם כל התוכנות והעיצובים.</p>
+        <ul class="ticks">
+          <li>108 עיצובים, מ-Windows 98 ועד macOS</li>
+          <li>Office 2024, מותקן ולא מופעל</li>
+          <li>תפריט להתקנת תוכנות</li>
+        </ul>
+      </article>
+      <article class="ed">
+        <button class="zoom" data-full="assets/img/lite-memory.webp" aria-label="הגדלה: מנהל המשימות ב-Super Lite: ‏0.7GB זיכרון ו-35 תהליכים"><img src="assets/img/lite-memory-sm.webp" width="800" height="450" loading="lazy" alt="מנהל המשימות ב-Super Lite: ‏0.7GB זיכרון ו-35 תהליכים"></button>
+        <h3>Super Lite</h3>
+        <p class="ed-for">למחשב ישן או חלש</p>
+        <p>רק מה שצריך: Word,&rlm; Excel,&rlm; PowerPoint, דפדפן ותוכנות קלות.</p>
+        <ul class="ticks">
+          <li>0.7GB זיכרון ו-35 תהליכים במחשב עם 2GB</li>
+          <li>פחות מ-4 דקות התקנה בבדיקה שלנו, על מחשב וירטואלי מהיר</li>
+        </ul>
+      </article>
+      <article class="ed">
+        <button class="zoom" data-full="assets/img/old-pc.webp" aria-label="הגדלה: שולחן העבודה על מעבד Athlon 64 מדומה"><img src="assets/img/old-pc-sm.webp" width="800" height="600" loading="lazy" alt="שולחן העבודה על מעבד Athlon 64 מדומה"></button>
+        <h3>Old PC</h3>
+        <p class="ed-for">למעבדי 64 ביט מלפני 2009</p>
+        <p>קובץ נפרד, למעבדים ש-Windows 11 כבר לא עולה עליהם, כמו Core 2 Duo ו-Athlon 64.</p>
+        <ul class="ticks">
+          <li>מקבל עדכוני דרייברים בלבד, בלי עדכוני אבטחה</li>
+          <li>נבדק על מעבדים מדומים. עוד לא על מחשב אמיתי</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">יש גם WinFlexOS Pi ל-Raspberry Pi 2. זו מערכת לינוקס קלה בעיצוב של WinFlexOS ולא Windows, והיא נבדקה עד עכשיו רק באמולטור.</p>
   </div>
 </section>
 
@@ -73,19 +114,23 @@
     <h2>ככה נראית ההתקנה</h2>
     <ol class="steps">
       <li>
-        <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: בחירת כונן"><img src="assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="מסך בחירת כונן"></button>
+        <button class="zoom" data-full="assets/img/setup-language.webp" aria-label="הגדלה: בחירת שפה"><img src="assets/img/setup-language-sm.webp" width="800" height="450" loading="lazy" alt="בחירת שפה"></button>
+        <h3>בוחרים שפה</h3>
+      </li>
+      <li>
+        <button class="zoom" data-full="assets/img/setup-edition-he.webp" aria-label="הגדלה: בחירת גרסה"><img src="assets/img/setup-edition-he-sm.webp" width="800" height="450" loading="lazy" alt="בחירת גרסה"></button>
+        <h3>בוחרים גרסה</h3>
+      </li>
+      <li>
+        <button class="zoom" data-full="assets/img/install-disk.webp" aria-label="הגדלה: בחירת כונן"><img src="assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="בחירת כונן"></button>
         <h3>בוחרים כונן</h3>
       </li>
       <li>
-        <button class="zoom" data-full="assets/img/install-progress.webp" aria-label="הגדלה: ההתקנה רצה"><img src="assets/img/install-progress-sm.webp" width="800" height="450" loading="lazy" alt="ההתקנה באמצע"></button>
-        <h3>מחכים כמה דקות</h3>
-      </li>
-      <li>
-        <button class="zoom" data-full="assets/img/install-user.webp" aria-label="הגדלה: יצירת משתמש"><img src="assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="מסך יצירת משתמש מקומי"></button>
+        <button class="zoom" data-full="assets/img/install-user.webp" aria-label="הגדלה: יצירת משתמש מקומי"><img src="assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="יצירת משתמש מקומי"></button>
         <h3>נותנים שם למשתמש</h3>
       </li>
       <li>
-        <button class="zoom" data-full="assets/img/desktop.webp" aria-label="הגדלה: שולחן העבודה"><img src="assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="שולחן העבודה הכהה של WinFlexOS"></button>
+        <button class="zoom" data-full="assets/img/lite-desktop.webp" aria-label="הגדלה: שולחן העבודה של WinFlexOS"><img src="assets/img/lite-desktop-sm.webp" width="800" height="450" loading="lazy" alt="שולחן העבודה של WinFlexOS"></button>
         <h3>אתם בפנים</h3>
       </li>
     </ol>
@@ -98,11 +143,11 @@
       <h2>מה יש בפנים</h2>
       <ul class="ticks">
         <li>מצב כהה מהרגע הראשון</li>
-        <li>Word,&rlm; Excel ו-PowerPoint כבר מותקנים</li>
+        <li>עברית ואנגלית, לפי מה שבחרתם במסך הראשון</li>
         <li>עובד גם על מחשבים בלי TPM 2.0 או Secure Boot</li>
         <li>ההגדרה הראשונית לא מתחברת לאינטרנט ולא מורידה עדכונים</li>
         <li>WinFlexMenu: כלי AI, שיפורים, ערכות נושא וגיימינג</li>
-        <li>Windows Update,&rlm; Defender ו-Edge פעילים ומתעדכנים</li>
+        <li>Windows Update מביא עדכוני אבטחה ודרייברים בלבד, בלי גרסאות חדשות באמצע</li>
       </ul>
     </div>
     <button class="zoom shot-frame" data-full="assets/img/menu-dashboard.webp" aria-label="הגדלה: WinFlexMenu">
@@ -113,26 +158,33 @@
 
 <section id="download" class="block download">
   <div class="wrap">
-    <h2>הורדה</h2>
+    <h2>התקנה</h2>
     <div class="dl-grid">
       <div class="dl-card">
         <dl class="file">
-          <div><dt>קובץ</dt><dd dir="ltr">WinFlexOS-26H2-18.12.2026.iso</dd></div>
-          <div><dt>גודל</dt><dd>8.7GB, צריך דיסק און קי של 16GB</dd></div>
-          <div><dt>בסיס</dt><dd>Windows 11 Pro 26H2&rlm; (26300.10075)</dd></div>
-          <div class="hash"><dt>SHA256</dt><dd><code dir="ltr" id="sha">9C0BC832939CE576B609DB0E07865BE79C9FE8EA9F2A4009C8875772F56A7E1B</code><button type="button" class="copy" data-copy="sha">העתקה</button></dd></div>
+          <div><dt>גרסה</dt><dd>28.12.2026,&rlm; Windows 11 26H2&rlm; (26300.10251)</dd></div>
+          <div><dt>קובץ</dt><dd dir="ltr">WinFlexOS-All-in-One-SuperLite-26H2-28.12.2026.iso</dd></div>
+          <div><dt>גודל</dt><dd>12.8GB, צריך דיסק און קי של 16GB</dd></div>
+          <div><dt>מעבד</dt><dd>64 ביט, שתי ליבות, מ-2009 בערך. לישנים יותר יש את Old PC</dd></div>
+          <div class="hash"><dt>SHA256</dt><dd><code dir="ltr" id="sha">308062716108ED8FFC285C63C6986FC377E6674D9C75CA41D06A6934FA471F12</code><button type="button" class="copy" data-copy="sha">העתקה</button></dd></div>
         </dl>
-        <a class="btn btn-big" href="https://drive.google.com/file/d/11oR9vJtlYLHlRl858F6aCAa9dRsG4_oh/view" rel="noopener" target="_blank">הורדה מ-Google Drive</a>
+        <p class="note">קובץ ההתקנה כולל את Windows ואת Office של Microsoft, ולכן הוא לא מוצע כאן להורדה. את החלקים שלנו אפשר לקבל על Windows 11 רגיל:</p>
+        <ul class="ticks">
+          <li><a href="https://www.microsoft.com/he-il/software-download/windows11" rel="noopener" target="_blank">Windows 11 מהאתר של Microsoft</a></li>
+          <li><a href="https://github.com/dor2500/zikit/releases/latest" rel="noopener" target="_blank">זיקית</a>: העיצובים, 99 מתוכם</li>
+          <li><a href="https://github.com/dor2500/WinFlexSetupModern/releases/latest" rel="noopener" target="_blank">WinFlexSetupModern</a>: ניקוי והאצה, עם ביטול בלחיצה</li>
+        </ul>
       </div>
       <div>
         <h3>איך מתקינים</h3>
         <ol class="howto">
-          <li>מורידים את <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a>.</li>
+          <li>מגבים את המחשב ומורידים את <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a>.</li>
           <li>בוחרים בו את הדיסק און קי ואת ה-ISO ולוחצים START. כל מה שעל הדיסק און קי יימחק.</li>
-          <li>מדליקים את המחשב מהדיסק און קי (בדרך כלל F12) ובוחרים כונן.</li>
+          <li>מדליקים את המחשב מהדיסק און קי (בדרך כלל F12), ובוחרים שפה, גרסה וכונן.</li>
         </ol>
+        <p class="note">במחשב ישן כדאי לחבר את הדיסק און קי ליציאת USB 3, אם יש. זה מקצר את ההתקנה.</p>
         <h3>בדיקת הקובץ</h3>
-        <pre dir="ltr"><code>Get-FileHash .\WinFlexOS-26H2-18.12.2026.iso</code></pre>
+        <pre dir="ltr"><code>Get-FileHash .\WinFlexOS-All-in-One-SuperLite-26H2-28.12.2026.iso</code></pre>
       </div>
     </div>
   </div>
@@ -147,11 +199,11 @@
     </details>
     <details>
       <summary>זה מגיע מופעל?</summary>
-      <p>לא. ל-Windows ול-Office צריך רישיון משלכם.</p>
+      <p>לא. ל-Windows ול-Office צריך רישיון משלכם. עד שמפעילים את Office אי אפשר לערוך מסמכים ב-Word.</p>
     </details>
     <details>
       <summary>זה בטוח?</summary>
-      <p>Defender, חומת האש ו-UAC עובדים כרגיל. המעקף רק מדלג על בדיקות החומרה בהתקנה.</p>
+      <p>בגרסאות עם Defender ההגנה, חומת האש ו-UAC עובדים כרגיל. בלי Defender צריך להתקין אנטי-וירוס אחר. גרסת Old PC לא מקבלת עדכוני אבטחה, אז לא כדאי להשתמש בה לבנק או למידע רגיש.</p>
     </details>
     <details>
       <summary>ההתקנה תמחק לי קבצים?</summary>

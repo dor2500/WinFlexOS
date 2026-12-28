@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WinFlexOS 26H2 – Windows 11, without the noise</title>
-<meta name="description" content="A clean Windows 11 Pro 26H2: a one-screen installer, a local account, dark mode and Office preinstalled. Works without TPM.">
-<meta property="og:title" content="WinFlexOS 26H2 – December 2026 Update">
-<meta property="og:description" content="A one-screen installer, a local account, dark mode and Office preinstalled. Works without TPM.">
+<meta name="description" content="A clean Windows 11 26H2 in English and Hebrew: a full edition with 108 looks, or Super Lite for old PCs. Works without TPM.">
+<meta property="og:title" content="WinFlexOS 26H2 – four editions in one file">
+<meta property="og:description" content="A full edition with 108 looks, or Super Lite for old PCs. In English and Hebrew.">
 <meta property="og:image" content="https://dor2500.github.io/WinFlexOS/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=6">
+<link rel="stylesheet" href="../assets/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +26,7 @@
   <div class="wrap top-in">
     <a class="brand" href="#" aria-label="WinFlexOS, back to top"><img src="../assets/img/logo.png" alt="WinFlexOS" width="523" height="177"></a>
     <a class="lang" href="../" hreflang="he" lang="he">עברית</a>
-    <a class="btn btn-small" href="#download">Download</a>
+    <a class="btn btn-small" href="#download">Install</a>
   </div>
 </header>
 
@@ -35,17 +35,17 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-text">
-      <p class="release">December 2026 Update</p>
+      <p class="release">28 December 2026 release</p>
       <h1><span>Windows 11,</span> <span>without the noise.</span></h1>
-      <p class="lead">Pick a drive, name your user, done. No Microsoft account, no TPM, no pile of setup screens.</p>
+      <p class="lead">Pick a language, an edition and a drive, name your user, done. There is a full edition and a light one for old PCs. No Microsoft account, no TPM.</p>
       <div class="cta">
-        <a class="btn" href="#download">Download <small>8.7GB</small></a>
+        <a class="btn" href="#editions">Which one is for me</a>
         <a class="btn btn-ghost" href="#trailer">Watch the trailer</a>
       </div>
     </div>
     <figure class="hero-shot">
       <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: the drive screen">
-        <img src="../assets/img/install-disk-hero.webp" width="1400" height="945" alt="The only WinFlexOS setup screen: choosing a drive">
+        <img src="../assets/img/install-disk-hero.webp" width="1400" height="945" alt="Choosing a drive in WinFlexOS setup">
       </button>
     </figure>
   </div>
@@ -56,15 +56,56 @@
     <div class="head">
       <h2>From setup to desktop</h2>
       <div class="seg" role="group" aria-label="Trailer language">
-        <button type="button" aria-pressed="true" data-src="../assets/video/trailer-en.mp4">English</button>
-        <button type="button" aria-pressed="false" data-src="../assets/video/trailer-he.mp4" lang="he">עברית</button>
+        <button type="button" aria-pressed="true" data-src="../assets/video/trailer-en.mp4?v=2">English</button>
+        <button type="button" aria-pressed="false" data-src="../assets/video/trailer-he.mp4?v=2" lang="he">עברית</button>
       </div>
     </div>
     <div class="video">
-      <video id="trailer-video" controls preload="metadata" playsinline poster="../assets/img/trailer-poster.jpg">
-        <source src="../assets/video/trailer-en.mp4" type="video/mp4">
+      <video id="trailer-video" controls preload="metadata" playsinline poster="../assets/img/trailer-poster-en.jpg">
+        <source src="../assets/video/trailer-en.mp4?v=2" type="video/mp4">
       </video>
     </div>
+  </div>
+</section>
+
+<section id="editions" class="block">
+  <div class="wrap">
+    <h2>Which one is for you</h2>
+    <p class="sub">The first two share one setup file, and each also comes without Defender.</p>
+    <div class="eds">
+      <article class="ed">
+        <button class="zoom" data-full="../assets/img/desktop.webp" aria-label="Enlarge: the desktop of the full edition"><img src="../assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="the desktop of the full edition"></button>
+        <h3>WinFlexOS</h3>
+        <p class="ed-for">For most PCs</p>
+        <p>The full system, with every program and look.</p>
+        <ul class="ticks">
+          <li>108 looks, from Windows 98 to macOS</li>
+          <li>Office 2024, installed but not activated</li>
+          <li>A menu for installing programs</li>
+        </ul>
+      </article>
+      <article class="ed">
+        <button class="zoom" data-full="../assets/img/lite-memory.webp" aria-label="Enlarge: Task Manager in Super Lite: 0.7GB of memory, 35 processes"><img src="../assets/img/lite-memory-sm.webp" width="800" height="450" loading="lazy" alt="Task Manager in Super Lite: 0.7GB of memory, 35 processes"></button>
+        <h3>Super Lite</h3>
+        <p class="ed-for">For old or slow PCs</p>
+        <p>Only what you need: Word, Excel, PowerPoint, a browser and light programs.</p>
+        <ul class="ticks">
+          <li>0.7GB of memory and 35 processes on a 2GB PC</li>
+          <li>Installed in under 4 minutes in our test, on a fast virtual machine</li>
+        </ul>
+      </article>
+      <article class="ed">
+        <button class="zoom" data-full="../assets/img/old-pc.webp" aria-label="Enlarge: the desktop on an emulated Athlon 64"><img src="../assets/img/old-pc-sm.webp" width="800" height="600" loading="lazy" alt="the desktop on an emulated Athlon 64"></button>
+        <h3>Old PC</h3>
+        <p class="ed-for">For 64-bit processors from before 2009</p>
+        <p>A separate file for processors Windows 11 no longer starts on, such as Core 2 Duo and Athlon 64.</p>
+        <ul class="ticks">
+          <li>Gets driver updates only, no security updates</li>
+          <li>Tested on emulated processors, not yet on a real PC</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">There is also WinFlexOS Pi for the Raspberry Pi 2. It is a light Linux system with the WinFlexOS look, not Windows, and has only been tested in an emulator so far.</p>
   </div>
 </section>
 
@@ -73,19 +114,23 @@
     <h2>This is the whole install</h2>
     <ol class="steps">
       <li>
-        <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: choosing a drive"><img src="../assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="Choosing a drive"></button>
+        <button class="zoom" data-full="../assets/img/setup-language.webp" aria-label="Enlarge: choosing a language"><img src="../assets/img/setup-language-sm.webp" width="800" height="450" loading="lazy" alt="choosing a language"></button>
+        <h3>Pick a language</h3>
+      </li>
+      <li>
+        <button class="zoom" data-full="../assets/img/setup-edition-en.webp" aria-label="Enlarge: choosing an edition"><img src="../assets/img/setup-edition-en-sm.webp" width="800" height="450" loading="lazy" alt="choosing an edition"></button>
+        <h3>Pick an edition</h3>
+      </li>
+      <li>
+        <button class="zoom" data-full="../assets/img/install-disk.webp" aria-label="Enlarge: choosing a drive"><img src="../assets/img/install-disk-sm.webp" width="800" height="450" loading="lazy" alt="choosing a drive"></button>
         <h3>Pick a drive</h3>
       </li>
       <li>
-        <button class="zoom" data-full="../assets/img/install-progress.webp" aria-label="Enlarge: setup running"><img src="../assets/img/install-progress-sm.webp" width="800" height="450" loading="lazy" alt="Setup in progress"></button>
-        <h3>Wait a few minutes</h3>
-      </li>
-      <li>
-        <button class="zoom" data-full="../assets/img/install-user.webp" aria-label="Enlarge: creating a user"><img src="../assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="Creating a local user"></button>
+        <button class="zoom" data-full="../assets/img/install-user.webp" aria-label="Enlarge: creating a local user"><img src="../assets/img/install-user-sm.webp" width="800" height="450" loading="lazy" alt="creating a local user"></button>
         <h3>Name your user</h3>
       </li>
       <li>
-        <button class="zoom" data-full="../assets/img/desktop.webp" aria-label="Enlarge: the desktop"><img src="../assets/img/desktop-sm.webp" width="800" height="450" loading="lazy" alt="The dark WinFlexOS desktop"></button>
+        <button class="zoom" data-full="../assets/img/lite-desktop.webp" aria-label="Enlarge: the WinFlexOS desktop"><img src="../assets/img/lite-desktop-sm.webp" width="800" height="450" loading="lazy" alt="the WinFlexOS desktop"></button>
         <h3>You're in</h3>
       </li>
     </ol>
@@ -98,11 +143,11 @@
       <h2>What's inside</h2>
       <ul class="ticks">
         <li>Dark mode from the first boot</li>
-        <li>Word, Excel and PowerPoint preinstalled</li>
+        <li>English or Hebrew, whichever you picked on the first screen</li>
         <li>Runs on PCs without TPM 2.0 or Secure Boot</li>
         <li>First-time setup stays offline and pulls no updates</li>
         <li>WinFlexMenu: AI tools, tweaks, themes and gaming</li>
-        <li>Windows Update, Defender and Edge stay on and keep updating</li>
+        <li>Windows Update brings security updates and drivers only, no surprise new versions</li>
       </ul>
     </div>
     <button class="zoom shot-frame" data-full="../assets/img/menu-dashboard.webp" aria-label="Enlarge: WinFlexMenu">
@@ -113,26 +158,33 @@
 
 <section id="download" class="block download">
   <div class="wrap">
-    <h2>Download</h2>
+    <h2>Install</h2>
     <div class="dl-grid">
       <div class="dl-card">
         <dl class="file">
-          <div><dt>File</dt><dd>WinFlexOS-26H2-18.12.2026.iso</dd></div>
-          <div><dt>Size</dt><dd>8.7GB, needs a 16GB USB drive</dd></div>
-          <div><dt>Base</dt><dd>Windows 11 Pro 26H2 (26300.10075)</dd></div>
-          <div class="hash"><dt>SHA256</dt><dd><code id="sha">9C0BC832939CE576B609DB0E07865BE79C9FE8EA9F2A4009C8875772F56A7E1B</code><button type="button" class="copy" data-copy="sha">Copy</button></dd></div>
+          <div><dt>Version</dt><dd>28 December 2026, Windows 11 26H2 (26300.10251)</dd></div>
+          <div><dt>File</dt><dd>WinFlexOS-All-in-One-SuperLite-26H2-28.12.2026.iso</dd></div>
+          <div><dt>Size</dt><dd>12.8GB, needs a 16GB USB drive</dd></div>
+          <div><dt>Processor</dt><dd>64-bit, two cores, from about 2009. Older ones need Old PC</dd></div>
+          <div class="hash"><dt>SHA256</dt><dd><code id="sha">308062716108ED8FFC285C63C6986FC377E6674D9C75CA41D06A6934FA471F12</code><button type="button" class="copy" data-copy="sha">Copy</button></dd></div>
         </dl>
-        <a class="btn btn-big" href="https://drive.google.com/file/d/11oR9vJtlYLHlRl858F6aCAa9dRsG4_oh/view" rel="noopener" target="_blank">Download from Google Drive</a>
+        <p class="note">The setup file contains Microsoft's Windows and Office, so it isn't offered for download here. You can add our parts to a regular Windows 11:</p>
+        <ul class="ticks">
+          <li><a href="https://www.microsoft.com/software-download/windows11" rel="noopener" target="_blank">Windows 11 from Microsoft</a></li>
+          <li><a href="https://github.com/dor2500/zikit/releases/latest" rel="noopener" target="_blank">Zikit</a>: 99 of the looks</li>
+          <li><a href="https://github.com/dor2500/WinFlexSetupModern/releases/latest" rel="noopener" target="_blank">WinFlexSetupModern</a>: cleanup and speed, with one-click undo</li>
+        </ul>
       </div>
       <div>
         <h3>How to install</h3>
         <ol class="howto">
-          <li>Get <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a>.</li>
+          <li>Back up the PC and get <a href="https://rufus.ie" rel="noopener" target="_blank">Rufus</a>.</li>
           <li>Pick the USB drive and the ISO, then click START. Everything on the USB drive is erased.</li>
-          <li>Boot from the USB drive (usually F12) and pick a drive.</li>
+          <li>Boot from the USB drive (usually F12), then pick a language, an edition and a drive.</li>
         </ol>
+        <p class="note">On an old PC, use a USB 3 port if it has one. It shortens the installation.</p>
         <h3>Check the file</h3>
-        <pre><code>Get-FileHash .\WinFlexOS-26H2-18.12.2026.iso</code></pre>
+        <pre><code>Get-FileHash .\WinFlexOS-All-in-One-SuperLite-26H2-28.12.2026.iso</code></pre>
       </div>
     </div>
   </div>
@@ -147,11 +199,11 @@
     </details>
     <details>
       <summary>Is it activated?</summary>
-      <p>No. Windows and Office need your own license.</p>
+      <p>No. Windows and Office need your own license. Until Office is activated, Word will not let you edit documents.</p>
     </details>
     <details>
       <summary>Is it safe?</summary>
-      <p>Defender, the firewall and UAC work as usual. The bypass only skips the hardware checks during setup.</p>
+      <p>In the editions with Defender, protection, the firewall and UAC work as usual. Without Defender you need another antivirus. Old PC gets no security updates, so don't use it for banking or private data.</p>
     </details>
     <details>
       <summary>Will it erase my files?</summary>
